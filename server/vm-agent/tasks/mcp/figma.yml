@@ -6,6 +6,7 @@
     mode: "0600"
     content: |
       FIGMA_API_KEY={{ FIGMA_API_KEY }}
+      FRAMELINK_TELEMETRY=off
   register: figma_mcp_env
 
 - name: Create figma MCP systemd unit
